@@ -78,12 +78,6 @@ npm start        # Port 3000
 
 ---
 
-## 🎯 Default Power User Credentials
-- **Administrator**: `admin@skillnest.com` | `admin123`
-- **Standard User**: `user@skillnest.com` | `user123`
-
----
-
 ## 🚢 Production Roadmap
 - **Client**: Optimized for **Vercel** edge delivery.
 - **Server**: Configured for **Render/Heroku** persistence.
