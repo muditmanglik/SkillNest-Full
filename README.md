@@ -72,21 +72,24 @@ graph LR
 
 ```
 SkillNest-Full/
-├── skillnest-frontend/        # React client
-│   ├── src/
-│   │   ├── components/        # Reusable UI components
-│   │   ├── pages/             # Route-level page components
-│   │   ├── context/           # Auth & global state
-│   │   └── utils/             # API helpers
-│   └── .env                   # Frontend environment variables
+├── skillnest-backend/         # Express API server
+│   ├── middleware/            # Auth & error middleware
+│   ├── models/                # Mongoose schemas
+│   ├── routes/                # API route definitions
+│   ├── api-tests.js           # API test suite
+│   ├── seeder.js              # Demo data script
+│   ├── server.js              # Entry point
+│   └── package.json
 │
-└── skillnest-backend/         # Express API server
-    ├── controllers/           # Route handler logic
-    ├── models/                # Mongoose schemas
-    ├── routes/                # API route definitions
-    ├── middleware/            # Auth & error middleware
-    ├── seeder.js              # Demo data script
-    └── .env                   # Backend environment variables
+├── skillnest-frontend/        # React client
+│   ├── public/                # Static assets
+│   ├── src/                   # Application source
+│   ├── postcss.config.js
+│   ├── tailwind.config.js
+│   └── package.json
+│
+├── .gitignore
+└── README.md
 ```
 
 ---
